@@ -1,0 +1,22 @@
+# Anki PSP deck: one card per line, front|back (or TAB-separated)
+# Lines starting with # are ignored.
+hello|hola
+goodbye|adios
+please|por favor
+thank you|gracias
+yes|si
+no|no
+water|agua
+food|comida
+house|casa
+dog|perro
+cat|gato
+book|libro
+friend|amigo
+family|familia
+today|hoy
+tomorrow|manana
+good morning|buenos dias
+good night|buenas noches
+How are you?|Como estas?
+My name is...|Me llamo...

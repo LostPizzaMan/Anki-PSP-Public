@@ -1,0 +1,7 @@
+*.o
+*.elf
+PARAM.SFO
+EBOOT.PBP
+decks/*.srs
+!ICON0.PNG
+*.lnk

@@ -1,0 +1,16 @@
+# JLPT N5 vocabulary sample (UTF-8)
+水|water (mizu)
+猫|cat (neko)
+犬|dog (inu)
+食べる|to eat (taberu)
+飲む|to drink (nomu)
+今日|today (kyou)
+明日|tomorrow (ashita)
+勉強する|to study (benkyou suru)
+学校|school (gakkou)
+先生|teacher (sensei)
+友達|friend (tomodachi)
+ありがとう|thank you
+おはようございます|good morning
+本を読む|to read a book (hon o yomu)
+日本語が少し話せます。|I can speak a little Japanese.

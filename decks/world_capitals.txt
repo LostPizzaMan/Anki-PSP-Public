@@ -1,0 +1,21 @@
+# World capitals
+France|Paris
+Japan|Tokyo
+Australia|Canberra
+Canada|Ottawa
+Brazil|Brasilia
+Egypt|Cairo
+Turkey|Ankara
+South Korea|Seoul
+Argentina|Buenos Aires
+Kenya|Nairobi
+Norway|Oslo
+Thailand|Bangkok
+Poland|Warsaw
+Morocco|Rabat
+New Zealand|Wellington
+Switzerland|Bern
+Vietnam|Hanoi
+Portugal|Lisbon
+Indonesia|Jakarta
+Mexico|Mexico City

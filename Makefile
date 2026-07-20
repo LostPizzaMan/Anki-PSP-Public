@@ -1,0 +1,18 @@
+TARGET = AnkiPSP
+OBJS = src/main.o src/gfx.o src/deck.o src/srs.o src/save.o src/unifont_data.o
+
+INCDIR =
+CFLAGS = -O2 -G0 -Wall
+CXXFLAGS = $(CFLAGS) -fno-exceptions -fno-rtti
+ASFLAGS = $(CFLAGS)
+
+LIBDIR =
+LDFLAGS =
+LIBS =
+
+EXTRA_TARGETS = EBOOT.PBP
+PSP_EBOOT_TITLE = Anki PSP
+PSP_EBOOT_ICON = ICON0.PNG
+
+PSPSDK = $(shell psp-config --pspsdk-path)
+include $(PSPSDK)/lib/build.mak
